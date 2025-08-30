@@ -1,0 +1,14 @@
+<h2>{{ isEdit ? ' Edit a product' : ' Add a Product' }}</h2>
+
+<form (ngSubmit)="save()">
+  <label>Name:</label>
+  <input [(ngModel)]="product.name" name="name" required /><br /><br />
+
+  <label>image (path):</label>
+  <input [(ngModel)]="product.image" name="image" /><br /><br />
+
+  <label>Description:</label>
+  <textarea [(ngModel)]="product.description" name="description"></textarea><br /><br />
+
+  <button type="submit">{{ isEdit ? 'Update' : 'Add' }}</button>
+</form>

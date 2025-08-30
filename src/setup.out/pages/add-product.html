@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>add-product</title>
+  <link rel="stylesheet" href="../assets/styles.css"/>
+</head>
+<body>
+<h2>Add / Edit Product</h2>
+<form action="/save" method="POST">
+  <label>Name:</label>
+  <input name="name" required />
+  <br />
+  <br />
+  <label>Image (path):</label>
+  <input name="image" />
+  <br />
+  <br />
+  <label>Description:</label>
+  <textarea name="description">
+  </textarea>
+  <br />
+  <br />
+  <button type="submit">Add </button>
+</form>
+
+</body>
+</html>
